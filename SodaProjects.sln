@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36422.26
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Files", "Files", "{BD918B1C-5260-42A3-A7F8-55D4C4A79914}"
+	ProjectSection(SolutionItems) = preProject
+		Files\scan_results.json = Files\scan_results.json
+		Files\scan_resultssqlserver_dwh_cor.json = Files\scan_resultssqlserver_dwh_cor.json
+		Files\scan_resultssqlserver_dwh_d365.json = Files\scan_resultssqlserver_dwh_d365.json
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Soda.ScanResults.App", "Soda.ScanResults.App\Soda.ScanResults.App.csproj", "{1F5D2B29-A618-4573-BF17-85A3C9092C3E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Scripts", "Scripts", "{765084A5-D170-4407-BC31-21D06697C6F0}"
+	ProjectSection(SolutionItems) = preProject
+		Scripts\Monitoring.sql = Scripts\Monitoring.sql
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F5D2B29-A618-4573-BF17-85A3C9092C3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F5D2B29-A618-4573-BF17-85A3C9092C3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F5D2B29-A618-4573-BF17-85A3C9092C3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F5D2B29-A618-4573-BF17-85A3C9092C3E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD7E1903-6DF1-4DBB-9A72-B93775D470C6}
+	EndGlobalSection
+EndGlobal
